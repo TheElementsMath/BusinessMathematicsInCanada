@@ -1,0 +1,11 @@
+# Bookdown build cache
+_bookdown_files/
+.Rproj.user/
+
+# Local R files
+.Rhistory
+.RData
+*.rds
+
+# Temporary HTML files from knitting individual chapters
+/*.html

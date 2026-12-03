@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>15.1 Loan Amortization | Business Mathematics in Canada</title>
+  <meta name="description" content="A study guide for introductory business mathematics, with explanations and worked examples to support Jerome’s textbook." />
+  <meta name="generator" content="bookdown 0.47 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="15.1 Loan Amortization | Business Mathematics in Canada" />
+  <meta property="og:type" content="book" />
+  
+  <meta property="og:description" content="A study guide for introductory business mathematics, with explanations and worked examples to support Jerome’s textbook." />
+  
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="15.1 Loan Amortization | Business Mathematics in Canada" />
+  
+  <meta name="twitter:description" content="A study guide for introductory business mathematics, with explanations and worked examples to support Jerome’s textbook." />
+  
+
+<meta name="author" content="The Elements Math" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="chapter-15-loan-amortization-mortgages.html"/>
+<link rel="next" href="direct-calculation-of-interest-and-principal-components.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="./">Business Mathematics</a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Copyright</a></li>
+<li class="chapter" data-level="" data-path="welcome.html"><a href="welcome.html"><i class="fa fa-check"></i>Welcome</a></li>
+<li class="chapter" data-level="" data-path="chapter-1-review-and-applications-of-basic-mathematics.html"><a href="chapter-1-review-and-applications-of-basic-mathematics.html"><i class="fa fa-check"></i>Chapter 1 Review and Applications of Basic Mathematics</a>
+<ul>
+<li class="chapter" data-level="" data-path="order-of-operations.html"><a href="order-of-operations.html"><i class="fa fa-check"></i>1.1 Order of Operations</a></li>
+<li class="chapter" data-level="" data-path="fractions-decimals-and-percents.html"><a href="fractions-decimals-and-percents.html"><i class="fa fa-check"></i>1.2 Fractions, Decimals, and Percents</a></li>
+<li class="chapter" data-level="" data-path="payroll.html"><a href="payroll.html"><i class="fa fa-check"></i>1.3 Payroll</a></li>
+<li class="chapter" data-level="" data-path="simple-and-weighted-averages.html"><a href="simple-and-weighted-averages.html"><i class="fa fa-check"></i>1.4 Simple and Weighted Averages</a></li>
+<li class="chapter" data-level="" data-path="taxes.html"><a href="taxes.html"><i class="fa fa-check"></i>1.5 Taxes</a></li>
+<li class="chapter" data-level="" data-path="chapter-1-review.html"><a href="chapter-1-review.html"><i class="fa fa-check"></i>Chapter 1 Review</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-2-review-and-applications-of-algebra.html"><a href="chapter-2-review-and-applications-of-algebra.html"><i class="fa fa-check"></i>Chapter 2 Review and Applications of Algebra</a>
+<ul>
+<li class="chapter" data-level="" data-path="operations-with-algebraic-expressions.html"><a href="operations-with-algebraic-expressions.html"><i class="fa fa-check"></i>2.1 Operations with Algebraic Expressions</a></li>
+<li class="chapter" data-level="" data-path="rules-and-properties-of-exponents.html"><a href="rules-and-properties-of-exponents.html"><i class="fa fa-check"></i>2.2 Rules and Properties of Exponents</a></li>
+<li class="chapter" data-level="" data-path="solving-linear-equations.html"><a href="solving-linear-equations.html"><i class="fa fa-check"></i>2.3 Solving Linear Equations</a></li>
+<li class="chapter" data-level="" data-path="manipulating-equations-and-formulas.html"><a href="manipulating-equations-and-formulas.html"><i class="fa fa-check"></i>2.4 Manipulating Equations and Formulas</a></li>
+<li class="chapter" data-level="" data-path="solving-word-problems.html"><a href="solving-word-problems.html"><i class="fa fa-check"></i>2.5 Solving Word Problems</a></li>
+<li class="chapter" data-level="" data-path="chapter-2-review.html"><a href="chapter-2-review.html"><i class="fa fa-check"></i>Chapter 2 Review</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-3-percent-and-percent-change.html"><a href="chapter-3-percent-and-percent-change.html"><i class="fa fa-check"></i>Chapter 3 Percent and Percent Change</a>
+<ul>
+<li class="chapter" data-level="" data-path="the-basic-percentage-problem.html"><a href="the-basic-percentage-problem.html"><i class="fa fa-check"></i>3.1 The Basic Percentage Problem</a></li>
+<li class="chapter" data-level="" data-path="percent-change-1.html"><a href="percent-change-1.html"><i class="fa fa-check"></i>3.2 Percent Change</a></li>
+<li class="chapter" data-level="" data-path="application-investment-returns-from-stocks-and-mutual-funds.html"><a href="application-investment-returns-from-stocks-and-mutual-funds.html"><i class="fa fa-check"></i>3.3 Application: Investment Returns from Stocks and Mutual Funds</a></li>
+<li class="chapter" data-level="" data-path="application-market-share-and-market-growth.html"><a href="application-market-share-and-market-growth.html"><i class="fa fa-check"></i>3.4 Application: Market Share and Market Growth</a></li>
+<li class="chapter" data-level="" data-path="chapter-3-review.html"><a href="chapter-3-review.html"><i class="fa fa-check"></i>Chapter 3 Review</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-4-ratios-and-proportions.html"><a href="chapter-4-ratios-and-proportions.html"><i class="fa fa-check"></i>Chapter 4 Ratios and Proportions</a>
+<ul>
+<li class="chapter" data-level="" data-path="ratios.html"><a href="ratios.html"><i class="fa fa-check"></i>4.1 Ratios</a></li>
+<li class="chapter" data-level="" data-path="proportions.html"><a href="proportions.html"><i class="fa fa-check"></i>4.2 Proportions</a></li>
+<li class="chapter" data-level="" data-path="application-allocation-and-proration.html"><a href="application-allocation-and-proration.html"><i class="fa fa-check"></i>4.3 Application: Allocation and Proration</a></li>
+<li class="chapter" data-level="" data-path="application-exchange-rates-and-currency-conversion.html"><a href="application-exchange-rates-and-currency-conversion.html"><i class="fa fa-check"></i>4.4 Application: Exchange Rates and Currency Conversion</a></li>
+<li class="chapter" data-level="" data-path="application-appreciation-and-depreciation-of-currencies.html"><a href="application-appreciation-and-depreciation-of-currencies.html"><i class="fa fa-check"></i>4.5 Application: Appreciation and Depreciation of Currencies</a></li>
+<li class="chapter" data-level="" data-path="application-index-numbers.html"><a href="application-index-numbers.html"><i class="fa fa-check"></i>4.6 Application: Index Numbers</a></li>
+<li class="chapter" data-level="" data-path="chapter-4-review.html"><a href="chapter-4-review.html"><i class="fa fa-check"></i>Chapter 4 Review</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-5-mathematics-of-merchandising.html"><a href="chapter-5-mathematics-of-merchandising.html"><i class="fa fa-check"></i>Chapter 5 Mathematics of Merchandising</a>
+<ul>
+<li class="chapter" data-level="" data-path="trade-discounts.html"><a href="trade-discounts.html"><i class="fa fa-check"></i>5.1 Trade Discounts</a></li>
+<li class="chapter" data-level="" data-path="cash-discounts-and-terms-of-payment.html"><a href="cash-discounts-and-terms-of-payment.html"><i class="fa fa-check"></i>5.2 Cash Discounts and Terms of Payment</a></li>
+<li class="chapter" data-level="" data-path="markup.html"><a href="markup.html"><i class="fa fa-check"></i>5.3 Markup</a></li>
+<li class="chapter" data-level="" data-path="markdown.html"><a href="markdown.html"><i class="fa fa-check"></i>5.4 Markdown</a></li>
+<li class="chapter" data-level="" data-path="comprehensive-applications.html"><a href="comprehensive-applications.html"><i class="fa fa-check"></i>5.5 Comprehensive Applications</a></li>
+<li class="chapter" data-level="" data-path="chapter-5-review.html"><a href="chapter-5-review.html"><i class="fa fa-check"></i>Chapter 5 Review</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-6-applications-of-linear-equations.html"><a href="chapter-6-applications-of-linear-equations.html"><i class="fa fa-check"></i>Chapter 6 Applications of Linear Equations</a>
+<ul>
+<li class="chapter" data-level="" data-path="introduction-to-graphical-techniques.html"><a href="introduction-to-graphical-techniques.html"><i class="fa fa-check"></i>6.1 Introduction to Graphical Techniques</a></li>
+<li class="chapter" data-level="" data-path="solving-two-equations-in-two-unknowns.html"><a href="solving-two-equations-in-two-unknowns.html"><i class="fa fa-check"></i>6.2 Solving Two Equations in Two Unknowns</a></li>
+<li class="chapter" data-level="" data-path="introduction-to-cost-volume-profit-analysis.html"><a href="introduction-to-cost-volume-profit-analysis.html"><i class="fa fa-check"></i>6.3 Introduction to Cost-Volume-Profit Analysis</a></li>
+<li class="chapter" data-level="" data-path="graphical-approach-to-cvp-analysis.html"><a href="graphical-approach-to-cvp-analysis.html"><i class="fa fa-check"></i>6.4 Graphical Approach to CVP Analysis</a></li>
+<li class="chapter" data-level="" data-path="revenue-and-cost-function-approach-to-cvp-analysis.html"><a href="revenue-and-cost-function-approach-to-cvp-analysis.html"><i class="fa fa-check"></i>6.5 Revenue and Cost Function Approach to CVP Analysis</a></li>
+<li class="chapter" data-level="" data-path="contribution-margin-approach-to-cvp-analysis.html"><a href="contribution-margin-approach-to-cvp-analysis.html"><i class="fa fa-check"></i>6.6 Contribution Margin Approach to CVP Analysis</a></li>
+<li class="chapter" data-level="" data-path="appendix-6a-ba-ii-plus-break-even-worksheet.html"><a href="appendix-6a-ba-ii-plus-break-even-worksheet.html"><i class="fa fa-check"></i>Appendix 6A BA II PLUS Break-Even Worksheet</a></li>
+<li class="chapter" data-level="" data-path="chapter-6-review.html"><a href="chapter-6-review.html"><i class="fa fa-check"></i>Chapter 6 Review</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-7-simple-interest.html"><a href="chapter-7-simple-interest.html"><i class="fa fa-check"></i>Chapter 7 Simple Interest</a>
+<ul>
+<li class="chapter" data-level="" data-path="basic-concepts.html"><a href="basic-concepts.html"><i class="fa fa-check"></i>7.1 Basic Concepts</a></li>
+<li class="chapter" data-level="" data-path="determining-the-time-period-term.html"><a href="determining-the-time-period-term.html"><i class="fa fa-check"></i>7.2 Determining the Time Period (Term)</a></li>
+<li class="chapter" data-level="" data-path="maturity-value-and-principal.html"><a href="maturity-value-and-principal.html"><i class="fa fa-check"></i>7.3 Maturity Value and Principal</a></li>
+<li class="chapter" data-level="" data-path="equivalent-payments.html"><a href="equivalent-payments.html"><i class="fa fa-check"></i>7.4 Equivalent Payments</a></li>
+<li class="chapter" data-level="" data-path="the-equivalent-value-of-a-payment-stream.html"><a href="the-equivalent-value-of-a-payment-stream.html"><i class="fa fa-check"></i>7.5 The Equivalent Value of a Payment Stream</a></li>
+<li class="chapter" data-level="" data-path="loans-a-principle-about-principal.html"><a href="loans-a-principle-about-principal.html"><i class="fa fa-check"></i>7.6 Loans: A Principle about Principal</a></li>
+<li class="chapter" data-level="" data-path="appendix-7a-an-aid-for-determining-days.html"><a href="appendix-7a-an-aid-for-determining-days.html"><i class="fa fa-check"></i>Appendix 7A An Aid for Determining Days</a></li>
+<li class="chapter" data-level="" data-path="appendix-7b-ba-ii-plus-date-worksheet.html"><a href="appendix-7b-ba-ii-plus-date-worksheet.html"><i class="fa fa-check"></i>Appendix 7B BA II PLUS DATE Worksheet</a></li>
+<li class="chapter" data-level="" data-path="chapter-7-review.html"><a href="chapter-7-review.html"><i class="fa fa-check"></i>Chapter 7 Review</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-8-applications-of-simple-interest.html"><a href="chapter-8-applications-of-simple-interest.html"><i class="fa fa-check"></i>Chapter 8 Applications of Simple Interest</a>
+<ul>
+<li class="chapter" data-level="" data-path="savings-accounts-and-short-term-gics.html"><a href="savings-accounts-and-short-term-gics.html"><i class="fa fa-check"></i>8.1 Savings Accounts and Short-Term GICs</a></li>
+<li class="chapter" data-level="" data-path="the-valuation-principle.html"><a href="the-valuation-principle.html"><i class="fa fa-check"></i>8.2 The Valuation Principle</a></li>
+<li class="chapter" data-level="" data-path="treasury-bills-and-commercial-paper.html"><a href="treasury-bills-and-commercial-paper.html"><i class="fa fa-check"></i>8.3 Treasury Bills and Commercial Paper</a></li>
+<li class="chapter" data-level="" data-path="demand-loans.html"><a href="demand-loans.html"><i class="fa fa-check"></i>8.4 Demand Loans</a></li>
+<li class="chapter" data-level="" data-path="canada-student-loans.html"><a href="canada-student-loans.html"><i class="fa fa-check"></i>8.5 Canada Student Loans</a></li>
+<li class="chapter" data-level="" data-path="chapter-8-review.html"><a href="chapter-8-review.html"><i class="fa fa-check"></i>Chapter 8 Review</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-9-compound-interest-future-value-and-present-value.html"><a href="chapter-9-compound-interest-future-value-and-present-value.html"><i class="fa fa-check"></i>Chapter 9 Compound Interest: Future Value and Present Value</a>
+<ul>
+<li class="chapter" data-level="" data-path="basic-concepts-1.html"><a href="basic-concepts-1.html"><i class="fa fa-check"></i>9.1 Basic Concepts</a></li>
+<li class="chapter" data-level="" data-path="future-value-or-maturity-value.html"><a href="future-value-or-maturity-value.html"><i class="fa fa-check"></i>9.2 Future Value or Maturity Value</a></li>
+<li class="chapter" data-level="" data-path="present-value.html"><a href="present-value.html"><i class="fa fa-check"></i>9.3 Present Value</a></li>
+<li class="chapter" data-level="" data-path="using-financial-calculators.html"><a href="using-financial-calculators.html"><i class="fa fa-check"></i>9.4 Using Financial Calculators</a></li>
+<li class="chapter" data-level="" data-path="other-applications-of-compounding.html"><a href="other-applications-of-compounding.html"><i class="fa fa-check"></i>9.5 Other Applications of Compounding</a></li>
+<li class="chapter" data-level="" data-path="equivalent-payment-streams.html"><a href="equivalent-payment-streams.html"><i class="fa fa-check"></i>9.6 Equivalent Payment Streams</a></li>
+<li class="chapter" data-level="" data-path="appendix-9a-relationships-between-nominal-and-effective-interest-rates.html"><a href="appendix-9a-relationships-between-nominal-and-effective-interest-rates.html"><i class="fa fa-check"></i>Appendix 9A Relationships Between Nominal and Effective Interest Rates</a></li>
+<li class="chapter" data-level="" data-path="chapter-9-review.html"><a href="chapter-9-review.html"><i class="fa fa-check"></i>Chapter 9 Review</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-10-compound-interest-further-topics-and-applications.html"><a href="chapter-10-compound-interest-further-topics-and-applications.html"><i class="fa fa-check"></i>Chapter 10 Compound Interest: Further Topics and Applications</a>
+<ul>
+<li class="chapter" data-level="" data-path="calculating-the-periodic-interest-rate-i.html"><a href="calculating-the-periodic-interest-rate-i.html"><i class="fa fa-check"></i>10.1 Calculating the Periodic Interest Rate <span class="math inline">\(i\)</span></a></li>
+<li class="chapter" data-level="" data-path="calculating-the-number-of-compounding-periods-n.html"><a href="calculating-the-number-of-compounding-periods-n.html"><i class="fa fa-check"></i>10.2 Calculating the Number of Compounding Periods <span class="math inline">\(n\)</span></a></li>
+<li class="chapter" data-level="" data-path="effective-interest-rate.html"><a href="effective-interest-rate.html"><i class="fa fa-check"></i>10.3 Effective Interest Rate</a></li>
+<li class="chapter" data-level="" data-path="equivalent-interest-rates.html"><a href="equivalent-interest-rates.html"><i class="fa fa-check"></i>10.4 Equivalent Interest Rates</a></li>
+<li class="chapter" data-level="" data-path="appendix-10a-the-ba-ii-plus-interest-conversion-worksheet.html"><a href="appendix-10a-the-ba-ii-plus-interest-conversion-worksheet.html"><i class="fa fa-check"></i>Appendix 10A The BA II PLUS Interest Conversion Worksheet</a></li>
+<li class="chapter" data-level="" data-path="appendix-10b-logarithms.html"><a href="appendix-10b-logarithms.html"><i class="fa fa-check"></i>Appendix 10B Logarithms</a></li>
+<li class="chapter" data-level="" data-path="appendix-10c-annualized-rates-of-return-and-growth.html"><a href="appendix-10c-annualized-rates-of-return-and-growth.html"><i class="fa fa-check"></i>Appendix 10C Annualized Rates of Return and Growth</a></li>
+<li class="chapter" data-level="" data-path="chapter-10-review.html"><a href="chapter-10-review.html"><i class="fa fa-check"></i>Chapter 10 Review</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-11-ordinary-annuities-future-value-and-present-value.html"><a href="chapter-11-ordinary-annuities-future-value-and-present-value.html"><i class="fa fa-check"></i>Chapter 11 Ordinary Annuities: Future Value and Present Value</a>
+<ul>
+<li class="chapter" data-level="" data-path="terminology.html"><a href="terminology.html"><i class="fa fa-check"></i>11.1 Terminology</a></li>
+<li class="chapter" data-level="" data-path="future-value-of-an-ordinary-simple-annuity.html"><a href="future-value-of-an-ordinary-simple-annuity.html"><i class="fa fa-check"></i>11.2 Future Value of an Ordinary Simple Annuity</a></li>
+<li class="chapter" data-level="" data-path="present-value-of-an-ordinary-simple-annuity.html"><a href="present-value-of-an-ordinary-simple-annuity.html"><i class="fa fa-check"></i>11.3 Present Value of an Ordinary Simple Annuity</a></li>
+<li class="chapter" data-level="" data-path="future-value-and-present-value-of-ordinary-general-annuities.html"><a href="future-value-and-present-value-of-ordinary-general-annuities.html"><i class="fa fa-check"></i>11.4 Future Value and Present Value of Ordinary General Annuities</a></li>
+<li class="chapter" data-level="" data-path="chapter-11-review.html"><a href="chapter-11-review.html"><i class="fa fa-check"></i>Chapter 11 Review</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-12-ordinary-annuities-periodic-payment-number-of-payments-and-interest-rate.html"><a href="chapter-12-ordinary-annuities-periodic-payment-number-of-payments-and-interest-rate.html"><i class="fa fa-check"></i>Chapter 12 Ordinary Annuities: Periodic Payment, Number of Payments, and Interest Rate</a>
+<ul>
+<li class="chapter" data-level="" data-path="calculating-the-periodic-payment.html"><a href="calculating-the-periodic-payment.html"><i class="fa fa-check"></i>12.1 Calculating the Periodic Payment</a></li>
+<li class="chapter" data-level="" data-path="calculating-the-number-of-payments.html"><a href="calculating-the-number-of-payments.html"><i class="fa fa-check"></i>12.2 Calculating the Number of Payments</a></li>
+<li class="chapter" data-level="" data-path="calculating-the-interest-rate.html"><a href="calculating-the-interest-rate.html"><i class="fa fa-check"></i>12.3 Calculating the Interest Rate</a></li>
+<li class="chapter" data-level="" data-path="appendix-12a-solving-for-an-unknown-periodic-rate.html"><a href="appendix-12a-solving-for-an-unknown-periodic-rate.html"><i class="fa fa-check"></i>Appendix 12A Solving for an Unknown Periodic Rate</a></li>
+<li class="chapter" data-level="" data-path="appendix-12b-true-annual-rates-and-financing-comparisons.html"><a href="appendix-12b-true-annual-rates-and-financing-comparisons.html"><i class="fa fa-check"></i>Appendix 12B True Annual Rates and Financing Comparisons</a></li>
+<li class="chapter" data-level="" data-path="chapter-12-review.html"><a href="chapter-12-review.html"><i class="fa fa-check"></i>Chapter 12 Review</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-13-annuities-due.html"><a href="chapter-13-annuities-due.html"><i class="fa fa-check"></i>Chapter 13 Annuities Due</a>
+<ul>
+<li class="chapter" data-level="" data-path="future-value-of-an-annuity-due.html"><a href="future-value-of-an-annuity-due.html"><i class="fa fa-check"></i>13.1 Future Value of an Annuity Due</a></li>
+<li class="chapter" data-level="" data-path="present-value-of-an-annuity-due.html"><a href="present-value-of-an-annuity-due.html"><i class="fa fa-check"></i>13.2 Present Value of an Annuity Due</a></li>
+<li class="chapter" data-level="" data-path="calculating-the-periodic-payment-number-of-payments-and-interest-rate.html"><a href="calculating-the-periodic-payment-number-of-payments-and-interest-rate.html"><i class="fa fa-check"></i>13.3 Calculating the Periodic Payment, Number of Payments, and Interest Rate</a></li>
+<li class="chapter" data-level="" data-path="comprehensive-annuity-problems.html"><a href="comprehensive-annuity-problems.html"><i class="fa fa-check"></i>13.4 Comprehensive Annuity Problems</a></li>
+<li class="chapter" data-level="" data-path="appendix-13a-the-true-cost-of-leasing-versus-buying.html"><a href="appendix-13a-the-true-cost-of-leasing-versus-buying.html"><i class="fa fa-check"></i>Appendix 13A The True Cost of Leasing Versus Buying</a></li>
+<li class="chapter" data-level="" data-path="chapter-13-review.html"><a href="chapter-13-review.html"><i class="fa fa-check"></i>Chapter 13 Review</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-14-annuities-special-situations.html"><a href="chapter-14-annuities-special-situations.html"><i class="fa fa-check"></i>Chapter 14 Annuities: Special Situations</a>
+<ul>
+<li class="chapter" data-level="" data-path="deferred-annuities.html"><a href="deferred-annuities.html"><i class="fa fa-check"></i>14.1 Deferred Annuities</a></li>
+<li class="chapter" data-level="" data-path="perpetuities.html"><a href="perpetuities.html"><i class="fa fa-check"></i>14.2 Perpetuities</a></li>
+<li class="chapter" data-level="" data-path="constant-growth-annuities.html"><a href="constant-growth-annuities.html"><i class="fa fa-check"></i>14.3 Constant-Growth Annuities</a></li>
+<li class="chapter" data-level="" data-path="chapter-14-review.html"><a href="chapter-14-review.html"><i class="fa fa-check"></i>Chapter 14 Review</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-15-loan-amortization-mortgages.html"><a href="chapter-15-loan-amortization-mortgages.html"><i class="fa fa-check"></i>Chapter 15 Loan Amortization: Mortgages</a>
+<ul>
+<li class="chapter" data-level="" data-path="loan-amortization.html"><a href="loan-amortization.html"><i class="fa fa-check"></i>15.1 Loan Amortization</a></li>
+<li class="chapter" data-level="" data-path="direct-calculation-of-interest-and-principal-components.html"><a href="direct-calculation-of-interest-and-principal-components.html"><i class="fa fa-check"></i>15.2 Direct Calculation of Interest and Principal Components</a></li>
+<li class="chapter" data-level="" data-path="mortgage-loans-fundamentals.html"><a href="mortgage-loans-fundamentals.html"><i class="fa fa-check"></i>15.3 Mortgage Loans: Fundamentals</a></li>
+<li class="chapter" data-level="" data-path="mortgage-applications.html"><a href="mortgage-applications.html"><i class="fa fa-check"></i>15.4 Mortgage Applications</a></li>
+<li class="chapter" data-level="" data-path="chapter-15-review.html"><a href="chapter-15-review.html"><i class="fa fa-check"></i>Chapter 15 Review</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-16-bonds-and-sinking-funds.html"><a href="chapter-16-bonds-and-sinking-funds.html"><i class="fa fa-check"></i>Chapter 16 Bonds and Sinking Funds</a>
+<ul>
+<li class="chapter" data-level="" data-path="basic-concepts-and-definitions.html"><a href="basic-concepts-and-definitions.html"><i class="fa fa-check"></i>16.1 Basic Concepts and Definitions</a></li>
+<li class="chapter" data-level="" data-path="bond-price-on-an-interest-payment-date.html"><a href="bond-price-on-an-interest-payment-date.html"><i class="fa fa-check"></i>16.2 Bond Price on an Interest Payment Date</a></li>
+<li class="chapter" data-level="" data-path="yield-to-maturity-on-an-interest-payment-date.html"><a href="yield-to-maturity-on-an-interest-payment-date.html"><i class="fa fa-check"></i>16.3 Yield to Maturity on an Interest Payment Date</a></li>
+<li class="chapter" data-level="" data-path="bond-price-on-any-date.html"><a href="bond-price-on-any-date.html"><i class="fa fa-check"></i>16.4 Bond Price on Any Date</a></li>
+<li class="chapter" data-level="" data-path="sinking-funds.html"><a href="sinking-funds.html"><i class="fa fa-check"></i>16.5 Sinking Funds</a></li>
+<li class="chapter" data-level="" data-path="chapter-16-review.html"><a href="chapter-16-review.html"><i class="fa fa-check"></i>Chapter 16 Review</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="chapter-17-business-investment-decisions.html"><a href="chapter-17-business-investment-decisions.html"><i class="fa fa-check"></i>Chapter 17 Business Investment Decisions</a>
+<ul>
+<li class="chapter" data-level="" data-path="comparing-business-to-personal-investment-decisions.html"><a href="comparing-business-to-personal-investment-decisions.html"><i class="fa fa-check"></i>17.1 Comparing Business to Personal Investment Decisions</a></li>
+<li class="chapter" data-level="" data-path="the-net-present-value-of-an-investment.html"><a href="the-net-present-value-of-an-investment.html"><i class="fa fa-check"></i>17.2 The Net Present Value of an Investment</a></li>
+<li class="chapter" data-level="" data-path="comparing-investment-projects.html"><a href="comparing-investment-projects.html"><i class="fa fa-check"></i>17.3 Comparing Investment Projects</a></li>
+<li class="chapter" data-level="" data-path="internal-rate-of-return.html"><a href="internal-rate-of-return.html"><i class="fa fa-check"></i>17.4 Internal Rate of Return</a></li>
+<li class="chapter" data-level="" data-path="comparing-npv-and-irr-approaches.html"><a href="comparing-npv-and-irr-approaches.html"><i class="fa fa-check"></i>17.5 Comparing NPV and IRR Approaches</a></li>
+<li class="chapter" data-level="" data-path="the-payback-period.html"><a href="the-payback-period.html"><i class="fa fa-check"></i>17.6 The Payback Period</a></li>
+<li class="chapter" data-level="" data-path="chapter-17-review.html"><a href="chapter-17-review.html"><i class="fa fa-check"></i>Chapter 17 Review</a></li>
+</ul></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Business Mathematics in Canada</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="loan-amortization" class="section level2 unnumbered hasAnchor">
+<h2>15.1 Loan Amortization<a href="loan-amortization.html#loan-amortization" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>An amortization schedule records what happens after each payment. It begins with the original loan balance and follows the loan until it is repaid. Businesses use the schedule to see how much interest was paid and how quickly principal was reduced.</p>
+<div class="definition-box">
+<p><strong>Amortization schedule</strong></p>
+<p>A table that tracks each payment, the interest charged, the principal repaid, and the remaining balance.</p>
+</div>
+<div class="definition-box">
+<p><strong>Schedule relationships</strong></p>
+<p>For each payment interval,</p>
+<p><span class="math display">\[
+\text{Interest}=\text{beginning balance}\times i,
+\]</span>
+<span class="math display">\[
+\text{Principal repaid}=PMT-\text{interest},
+\]</span>
+<span class="math display">\[
+\text{Ending balance}=\text{beginning balance}-\text{principal repaid}.
+\]</span></p>
+<p>The next period’s beginning balance is the previous period’s ending balance.</p>
+</div>
+<div class="example-box">
+<p><strong>Example 1</strong></p>
+<p><strong>Build an amortization schedule</strong></p>
+<p><strong>Problem:</strong> Cedar Grove Catering borrows $8,400 at 8.4% compounded quarterly. The loan is repaid with equal quarterly payments over two years. Construct the schedule and find the total interest.</p>
+<details class="answer-dropdown solution-dropdown">
+<summary>
+Show Solution
+</summary>
+<p>The quarterly rate is <span class="math inline">\(i=0.084/4=0.021\)</span>, and there are <span class="math inline">\(n=2(4)=8\)</span> payments. The theoretical payment is</p>
+<p><span class="math display">\[
+PMT=\frac{8{,}400(0.021)}{1-(1.021)^{-8}}=\$1{,}151.6297\ldots
+\]</span></p>
+<p>Use $1,151.63 for regular payments. In each row, calculate interest from the beginning balance, then subtract the principal portion from that balance. The last payment is adjusted by a few cents to bring the loan balance to zero.</p>
+<table style="width:100%;">
+<colgroup>
+<col width="16%" />
+<col width="16%" />
+<col width="16%" />
+<col width="16%" />
+<col width="16%" />
+<col width="16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="right">Payment</th>
+<th align="right">Beginning balance</th>
+<th align="right">Payment</th>
+<th align="right">Interest</th>
+<th align="right">Principal</th>
+<th align="right">Ending balance</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="right">0</td>
+<td align="right">$8,400.00</td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">$8,400.00</td>
+</tr>
+<tr class="even">
+<td align="right">1</td>
+<td align="right">$8,400.00</td>
+<td align="right">$1,151.63</td>
+<td align="right">$176.40</td>
+<td align="right">$975.23</td>
+<td align="right">$7,424.77</td>
+</tr>
+<tr class="odd">
+<td align="right">2</td>
+<td align="right">$7,424.77</td>
+<td align="right">$1,151.63</td>
+<td align="right">$155.92</td>
+<td align="right">$995.71</td>
+<td align="right">$6,429.06</td>
+</tr>
+<tr class="even">
+<td align="right">3</td>
+<td align="right">$6,429.06</td>
+<td align="right">$1,151.63</td>
+<td align="right">$135.01</td>
+<td align="right">$1,016.62</td>
+<td align="right">$5,412.44</td>
+</tr>
+<tr class="odd">
+<td align="right">4</td>
+<td align="right">$5,412.44</td>
+<td align="right">$1,151.63</td>
+<td align="right">$113.66</td>
+<td align="right">$1,037.97</td>
+<td align="right">$4,374.47</td>
+</tr>
+<tr class="even">
+<td align="right">5</td>
+<td align="right">$4,374.47</td>
+<td align="right">$1,151.63</td>
+<td align="right">$91.86</td>
+<td align="right">$1,059.77</td>
+<td align="right">$3,314.70</td>
+</tr>
+<tr class="odd">
+<td align="right">6</td>
+<td align="right">$3,314.70</td>
+<td align="right">$1,151.63</td>
+<td align="right">$69.61</td>
+<td align="right">$1,082.02</td>
+<td align="right">$2,232.68</td>
+</tr>
+<tr class="even">
+<td align="right">7</td>
+<td align="right">$2,232.68</td>
+<td align="right">$1,151.63</td>
+<td align="right">$46.89</td>
+<td align="right">$1,104.74</td>
+<td align="right">$1,127.94</td>
+</tr>
+<tr class="odd">
+<td align="right">8</td>
+<td align="right">$1,127.94</td>
+<td align="right">$1,151.63</td>
+<td align="right">$23.69</td>
+<td align="right">$1,127.94</td>
+<td align="right">$0.00</td>
+</tr>
+<tr class="even">
+<td align="right"><strong>Total</strong></td>
+<td align="right"></td>
+<td align="right"><strong>$9,213.04</strong></td>
+<td align="right"><strong>$813.04</strong></td>
+<td align="right"><strong>$8,400.00</strong></td>
+<td align="right"></td>
+</tr>
+</tbody>
+</table>
+<p>The final payment is $1,151.63 in this schedule. The rounded rows leave a zero ending balance; total payments of $9,213.04 equal the original principal plus $813.04 of interest.</p>
+</details>
+</div>
+<div id="reading-and-building-schedule-rows" class="section level3 unnumbered unlisted hasAnchor">
+<h3>Reading and Building Schedule Rows<a href="loan-amortization.html#reading-and-building-schedule-rows" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Use the previous ending balance as the next beginning balance. In a cent-level schedule, round each interest amount to cents, then calculate that row’s principal and ending balance. Repeating a rounded regular payment can leave a small amount owing, so adjust the final payment to equal the remaining balance plus its interest.</p>
+<div class="example-box">
+<p><strong>Example 1</strong></p>
+<p><strong>Adjust the final payment</strong></p>
+<p><strong>Problem:</strong> A small business borrows $3,200 at 3.2% compounded quarterly and repays the loan with four quarterly payments. Find the regular payment, complete the schedule, and calculate total interest.</p>
+<details class="answer-dropdown solution-dropdown">
+<summary>
+Show Solution
+</summary>
+<p>The quarterly rate is <span class="math inline">\(i=0.032/4=0.008\)</span>, with <span class="math inline">\(n=4\)</span>. The theoretical payment is</p>
+<p><span class="math display">\[
+PMT=\frac{3{,}200(0.008)}{1-(1.008)^{-4}}=\$816.0637\ldots
+\]</span></p>
+<p>Use $816.06 for the first three payments. The last payment equals the remaining balance plus the interest for the last quarter.</p>
+<table style="width:100%;">
+<colgroup>
+<col width="16%" />
+<col width="16%" />
+<col width="16%" />
+<col width="16%" />
+<col width="16%" />
+<col width="16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="right">Payment</th>
+<th align="right">Beginning balance</th>
+<th align="right">Payment</th>
+<th align="right">Interest</th>
+<th align="right">Principal</th>
+<th align="right">Ending balance</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="right">0</td>
+<td align="right">$3,200.00</td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">—</td>
+<td align="right">$3,200.00</td>
+</tr>
+<tr class="even">
+<td align="right">1</td>
+<td align="right">$3,200.00</td>
+<td align="right">$816.06</td>
+<td align="right">$25.60</td>
+<td align="right">$790.46</td>
+<td align="right">$2,409.54</td>
+</tr>
+<tr class="odd">
+<td align="right">2</td>
+<td align="right">$2,409.54</td>
+<td align="right">$816.06</td>
+<td align="right">$19.28</td>
+<td align="right">$796.78</td>
+<td align="right">$1,612.76</td>
+</tr>
+<tr class="even">
+<td align="right">3</td>
+<td align="right">$1,612.76</td>
+<td align="right">$816.06</td>
+<td align="right">$12.90</td>
+<td align="right">$803.16</td>
+<td align="right">$809.60</td>
+</tr>
+<tr class="odd">
+<td align="right">4</td>
+<td align="right">$809.60</td>
+<td align="right">$816.08</td>
+<td align="right">$6.48</td>
+<td align="right">$809.60</td>
+<td align="right">$0.00</td>
+</tr>
+<tr class="even">
+<td align="right"><strong>Total</strong></td>
+<td align="right"></td>
+<td align="right"><strong>$3,264.26</strong></td>
+<td align="right"><strong>$64.26</strong></td>
+<td align="right"><strong>$3,200.00</strong></td>
+<td align="right"></td>
+</tr>
+</tbody>
+</table>
+<p>The final payment is $816.08. Total payments equal $3,200.00 plus $64.26 interest.</p>
+</details>
+</div>
+</div>
+<div id="ba-ii-plus-amortization-worksheet" class="section level3 unnumbered unlisted hasAnchor">
+<h3>BA II PLUS Amortization Worksheet<a href="loan-amortization.html#ba-ii-plus-amortization-worksheet" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>The BA II PLUS AMORT worksheet reports the balance and the interest and principal totals for selected payment numbers. First calculate the payment in the TVM worksheet, then enter the rounded payment in the amortization worksheet. For a group of payments from <span class="math inline">\(P1\)</span> through <span class="math inline">\(P2\)</span>, <strong>BAL</strong> is the balance after payment <span class="math inline">\(P2\)</span>, while <strong>PRN</strong> and <strong>INT</strong> are totals across that payment range.</p>
+<div class="example-box">
+<p><strong>Example 1</strong></p>
+<p><strong>Check the totals for four payments</strong></p>
+<p><strong>Problem:</strong> Use the BA II PLUS AMORT worksheet to check the total interest and principal for the four-payment loan in the previous example.</p>
+<details class="answer-dropdown solution-dropdown">
+<summary>
+Show Solution
+</summary>
+<p>Set P/Y = 4 and C/Y = 4. Calculate the payment with <span class="math inline">\(N=4\)</span>, <span class="math inline">\(I/Y=3.2\)</span>, <span class="math inline">\(PV=3{,}200\)</span>, and <span class="math inline">\(FV=0\)</span>. The calculator gives an unrounded payment of about $816.0637. Enter the payment rounded to $816.06 as a negative cash flow in the AMORT worksheet. Set <span class="math inline">\(P1=1\)</span> and <span class="math inline">\(P2=4\)</span>.</p>
+<p>The worksheet should report total principal of $3,200.00 and total interest of about $64.26, with a balance of approximately zero after the adjusted final payment. To inspect only the fourth payment, set <span class="math inline">\(P1=P2=4\)</span>.</p>
+<div class="calculator">
+<p><strong>BA II PLUS key sequence</strong></p>
+<p>Set P/Y = 4 and C/Y = 4 using [2nd] [P/Y], [4] [ENTER], [↓], [4] [ENTER], [2nd] [QUIT]. Confirm END mode. Clear TVM with [2nd] [FV]. Enter [4] [N], [3.2] [I/Y], [3,200] [PV], [0] [FV], then [CPT] [PMT]. Re-enter PMT rounded to $816.06. Press [2nd] [AMORT], enter P1 = 1 and P2 = 4, and scroll through BAL, PRN, and INT.</p>
+</div>
+</details>
+</div>
+</div>
+<div id="calculating-a-loan-balance" class="section level3 unnumbered unlisted hasAnchor">
+<h3>Calculating a Loan Balance<a href="loan-amortization.html#calculating-a-loan-balance" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>A balance after <span class="math inline">\(k\)</span> payments is the amount still owed immediately after payment <span class="math inline">\(k\)</span>. The <strong>prospective method</strong> values the remaining payments at that date. The <strong>retrospective method</strong> grows the original loan forward and subtracts the accumulated value of payments already made.</p>
+<div class="definition-box">
+<p><strong>Prospective balance</strong></p>
+<p>For <span class="math inline">\(n-k\)</span> payments remaining immediately after payment <span class="math inline">\(k\)</span>,</p>
+<p><span class="math display">\[
+B_k=PMT\left(\frac{1-(1+i)^{-(n-k)}}{i}\right).
+\]</span></p>
+</div>
+<div class="definition-box">
+<p><strong>Retrospective balance</strong></p>
+<p>Grow the original loan to payment <span class="math inline">\(k\)</span>, then subtract the accumulated value of the first <span class="math inline">\(k\)</span> payments:</p>
+<p><span class="math display">\[
+B_k=PV(1+i)^k-PMT\left(\frac{(1+i)^k-1}{i}\right).
+\]</span></p>
+</div>
+<div class="example-box">
+<p><strong>Example 1</strong></p>
+<p><strong>Find the balance after nine monthly payments</strong></p>
+<p><strong>Problem:</strong> A retailer borrows $6,500 at 6.6% compounded monthly for three years. The monthly payment is $199.51. Find the balance immediately after payment 9.</p>
+<details class="answer-dropdown solution-dropdown">
+<summary>
+Show Solution
+</summary>
+<p>The monthly rate is <span class="math inline">\(i=0.066/12=0.0055\)</span>, <span class="math inline">\(n=36\)</span>, and <span class="math inline">\(k=9\)</span>. Using the actual rounded payment, the retrospective method gives</p>
+<p><span class="math display">\[
+B_9=6{,}500(1.0055)^9-199.51\left(\frac{(1.0055)^9-1}{0.0055}\right)
+\approx \$4{,}993.32.
+\]</span></p>
+<p>The cent-level schedule gives $4,993.31 because it rounds the interest amount in every row. The retrospective formula using the rounded payment gives $4,993.32, a one-cent difference. Using the unrounded theoretical payment in either balance formula gives about $4,993.27. State which payment and rounding convention is being used; for the cent-level schedule, the balance is $4,993.31.</p>
+</details>
+</div>
+</div>
+<div id="final-payments-and-partial-schedules" class="section level3 unnumbered unlisted hasAnchor">
+<h3>Final Payments and Partial Schedules<a href="loan-amortization.html#final-payments-and-partial-schedules" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>When the regular payment does not repay a loan in a whole number of periods, make the full regular payment for each complete interval and then calculate a smaller final payment. A partial schedule shows only the rows needed to answer a question.</p>
+<div class="example-box">
+<p><strong>Example 1</strong></p>
+<p><strong>Find a loan’s final payment</strong></p>
+<p><strong>Problem:</strong> A supplier borrows $30,000 at 10.4% compounded quarterly and pays $1,700 at the end of each quarter. Find the balance after payment 10 and the final payment.</p>
+<details class="answer-dropdown solution-dropdown">
+<summary>
+Show Solution
+</summary>
+<p>The quarterly rate is <span class="math inline">\(i=0.104/4=0.026\)</span>. Solve for the number of regular payment intervals:</p>
+<p><span class="math display">\[
+n=\frac{-\ln(1-PV\cdot i/PMT)}{\ln(1+i)}
+=\frac{-\ln(1-30{,}000(0.026)/1{,}700)}{\ln(1.026)}
+\approx23.921.
+\]</span></p>
+<p>There are 23 full payments, followed by a smaller payment on date 24. After payment 10, the balance is about $19,645.47. After payment 23, about $1,528.32 remains. Interest for the final quarter is <span class="math inline">\(1{,}528.32(0.026)=\$39.74\)</span>, so the final payment is about $1,568.06.</p>
+<div class="calculator">
+<p><strong>BA II PLUS check</strong></p>
+<p>Set P/Y = 4 and C/Y = 4. Enter PV = 30,000, PMT = −1,700, FV = 0, and compute N. The result is about 23.921. For the balance after payment 10, use the AMORT worksheet with P1 = P2 = 10. To obtain the final payment, calculate the remaining balance after payment 23 and add one quarter’s interest.</p>
+</div>
+</details>
+</div>
+<div class="example-box">
+<p><strong>Example 2</strong></p>
+<p><strong>Show two consecutive schedule rows</strong></p>
+<p><strong>Problem:</strong> Use the $6,500 loan at 6.6% compounded monthly from the previous balance example. The balance after payment 9 is $4,993.31. Show payments 10 and 11.</p>
+<details class="answer-dropdown solution-dropdown">
+<summary>
+Show Solution
+</summary>
+<p>Payment 10 interest is <span class="math inline">\(4{,}993.31(0.0055)=\$27.46\)</span>. Principal is $199.51 − $27.46 = $172.05, leaving $4,821.26.</p>
+<p>Payment 11 interest is <span class="math inline">\(4{,}821.26(0.0055)=\$26.52\)</span>. Principal is $199.51 − $26.52 = $172.99, leaving $4,648.27.</p>
+<table style="width:100%;">
+<colgroup>
+<col width="16%" />
+<col width="16%" />
+<col width="16%" />
+<col width="16%" />
+<col width="16%" />
+<col width="16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="right">Payment</th>
+<th align="right">Beginning balance</th>
+<th align="right">Payment</th>
+<th align="right">Interest</th>
+<th align="right">Principal</th>
+<th align="right">Ending balance</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="right">10</td>
+<td align="right">$4,993.31</td>
+<td align="right">$199.51</td>
+<td align="right">$27.46</td>
+<td align="right">$172.05</td>
+<td align="right">$4,821.26</td>
+</tr>
+<tr class="even">
+<td align="right">11</td>
+<td align="right">$4,821.26</td>
+<td align="right">$199.51</td>
+<td align="right">$26.52</td>
+<td align="right">$172.99</td>
+<td align="right">$4,648.27</td>
+</tr>
+</tbody>
+</table>
+</details>
+</div>
+</div>
+<div id="practice-problems-with-solutions-68" class="section level3 unnumbered unlisted hasAnchor">
+<h3>Practice Problems with Solutions<a href="loan-amortization.html#practice-problems-with-solutions-68" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<div class="exercise-box">
+<p><strong>Exercise 1</strong></p>
+<p>A $45,000 loan is repaid with seven annual payments. The nominal rate is 10.5% compounded semiannually. Find the annual payment and total interest.</p>
+<details class="answer-dropdown">
+<summary>
+Show answer
+</summary>
+<p>The equivalent annual rate is <span class="math inline">\(i=(1+0.105/2)^2-1=0.10775625\)</span>. Thus</p>
+<p><span class="math display">\[
+PMT=\frac{45{,}000(0.10775625)}{1-(1.10775625)^{-7}}\approx\$9{,}480.56.
+\]</span></p>
+<p>Using the unrounded payment, total payments are about $66,363.94 and total interest is about $21,363.94. Small cent differences can occur if each schedule row is rounded.</p>
+</details>
+</div>
+<div class="exercise-box">
+<p><strong>Exercise 2</strong></p>
+<p>A $16,000 loan is repaid monthly over four years at 6.6% compounded monthly. Find its balance after 24 payments, using the unrounded theoretical payment.</p>
+<details class="answer-dropdown">
+<summary>
+Show answer
+</summary>
+<p>The payment is about $380.1776. There are 24 payments remaining after payment 24. The prospective balance is</p>
+<p><span class="math display">\[
+B_{24}=380.1776\left(\frac{1-(1.0055)^{-24}}{0.0055}\right)\approx\$8{,}525.79.
+\]</span></p>
+</details>
+</div>
+<div class="exercise-box">
+<p><strong>Exercise 3</strong></p>
+<p>A $22,000 loan charges 9.6% compounded monthly and requires $550 monthly payments. Find the final payment.</p>
+<details class="answer-dropdown">
+<summary>
+Show answer
+</summary>
+<p>The monthly rate is <span class="math inline">\(i=0.096/12=0.008\)</span>. The theoretical number of payments is about 48.400, so make 48 full payments. The balance after payment 48 is about $218.99. One month’s interest is about $1.75, making the final payment about $220.74 on payment date 49.</p>
+</details>
+</div>
+<hr />
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="chapter-15-loan-amortization-mortgages.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="direct-calculation-of-interest-and-principal-components.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": null,
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": null,
+    "text": null
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": null,
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "section"
+  }
+});
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    var src = "true";
+    if (src === "" || src === "true") src = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/latest.js?config=TeX-MML-AM_CHTML";
+    if (location.protocol !== "file:")
+      if (/^https?:/.test(src))
+        src = src.replace(/^https?:/, '');
+    script.src = src;
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+</body>
+
+</html>

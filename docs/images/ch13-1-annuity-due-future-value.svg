@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="231" viewBox="0 0 960 231">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#276A9B"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="480.0" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#243746">Accumulate beginning-of-period payments to the end date</text>
+<line x1="105" y1="76" x2="855" y2="76" stroke="#243746" stroke-width="2"/>
+<text x="105" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#243746">0</text>
+<line x1="105" y1="69" x2="105" y2="84" stroke="#243746" stroke-width="2"/>
+<text x="240.0" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#243746">1</text>
+<line x1="240.0" y1="69" x2="240.0" y2="84" stroke="#243746" stroke-width="2"/>
+<text x="375.0" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#243746">2</text>
+<line x1="375.0" y1="69" x2="375.0" y2="84" stroke="#243746" stroke-width="2"/>
+<text x="525.0" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#243746">…</text>
+<line x1="525.0" y1="69" x2="525.0" y2="84" stroke="#243746" stroke-width="2"/>
+<text x="705.0" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#243746">n−1</text>
+<line x1="705.0" y1="69" x2="705.0" y2="84" stroke="#243746" stroke-width="2"/>
+<text x="855" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#243746">n</text>
+<line x1="855" y1="69" x2="855" y2="84" stroke="#243746" stroke-width="2"/>
+<line x1="855" y1="38" x2="855" y2="124" stroke="#E8A23A" stroke-width="2" stroke-dasharray="5,4"/>
+<line x1="105" y1="78" x2="105" y2="98" stroke="#276A9B" stroke-width="2"/>
+<path d="M 100 94 L 105 102 L 110 94 Z" fill="#276A9B"/>
+<text x="105" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#276A9B">PMT</text>
+<line x1="240.0" y1="78" x2="240.0" y2="98" stroke="#276A9B" stroke-width="2"/>
+<path d="M 235.0 94 L 240.0 102 L 245.0 94 Z" fill="#276A9B"/>
+<text x="240.0" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#276A9B">PMT</text>
+<line x1="375.0" y1="78" x2="375.0" y2="98" stroke="#276A9B" stroke-width="2"/>
+<path d="M 370.0 94 L 375.0 102 L 380.0 94 Z" fill="#276A9B"/>
+<text x="375.0" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#276A9B">PMT</text>
+<line x1="705.0" y1="78" x2="705.0" y2="98" stroke="#276A9B" stroke-width="2"/>
+<path d="M 700.0 94 L 705.0 102 L 710.0 94 Z" fill="#276A9B"/>
+<text x="705.0" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#276A9B">PMT</text>
+<text x="855" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#E8A23A">FVₙ</text>
+<line x1="105" y1="145" x2="855" y2="145" stroke="#276A9B" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrow)" />
+<text x="480.0" y="141" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#536873">grow to n</text>
+<line x1="240.0" y1="162" x2="855" y2="162" stroke="#276A9B" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrow)" />
+<text x="547.5" y="158" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#536873">grow to n</text>
+<line x1="375.0" y1="179" x2="855" y2="179" stroke="#276A9B" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrow)" />
+<text x="615.0" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#536873">grow to n</text>
+<line x1="705.0" y1="196" x2="855" y2="196" stroke="#276A9B" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrow)" />
+<text x="780.0" y="192" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#536873">grow 1 period</text>
+<text x="480.0" y="219" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#536873">The payment at time 0 earns n periods; the last due payment earns one.</text>
+</svg>

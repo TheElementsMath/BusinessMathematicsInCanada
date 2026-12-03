@@ -1,0 +1,10 @@
+bookdown::gitbook:
+  css: style.css
+  split_by: section
+  config:
+    toc:
+      collapse: section
+      before: |
+        <li><a href="./">Business Mathematics</a></li>
+    sharing: null
+    download: null

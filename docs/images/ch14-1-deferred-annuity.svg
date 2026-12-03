@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#276A9B"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="480.0" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#243746">Deferred annuity: wait, value the payments, then discount to today</text>
+<line x1="105" y1="78" x2="855" y2="78" stroke="#243746" stroke-width="2"/>
+<text x="105" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#243746">Today</text>
+<line x1="105" y1="71" x2="105" y2="86" stroke="#243746" stroke-width="2"/>
+<text x="195.0" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#243746">1</text>
+<line x1="195.0" y1="71" x2="195.0" y2="86" stroke="#243746" stroke-width="2"/>
+<text x="292.5" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#243746">…</text>
+<line x1="292.5" y1="71" x2="292.5" y2="86" stroke="#243746" stroke-width="2"/>
+<text x="442.5" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#243746">d</text>
+<line x1="442.5" y1="71" x2="442.5" y2="86" stroke="#243746" stroke-width="2"/>
+<text x="532.5" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#243746">d+1</text>
+<line x1="532.5" y1="71" x2="532.5" y2="86" stroke="#243746" stroke-width="2"/>
+<text x="622.5" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#243746">d+2</text>
+<line x1="622.5" y1="71" x2="622.5" y2="86" stroke="#243746" stroke-width="2"/>
+<text x="712.5" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#243746">…</text>
+<line x1="712.5" y1="71" x2="712.5" y2="86" stroke="#243746" stroke-width="2"/>
+<text x="855" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#243746">d+n</text>
+<line x1="855" y1="71" x2="855" y2="86" stroke="#243746" stroke-width="2"/>
+<line x1="105" y1="39" x2="105" y2="122" stroke="#E8A23A" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="105" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#E8A23A">PV₀</text>
+<line x1="442.5" y1="39" x2="442.5" y2="122" stroke="#E8A23A" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="442.5" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#E8A23A">PVd</text>
+<line x1="532.5" y1="80" x2="532.5" y2="100" stroke="#276A9B" stroke-width="2"/>
+<path d="M 527.5 96 L 532.5 104 L 537.5 96 Z" fill="#276A9B"/>
+<text x="532.5" y="119" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#276A9B">PMT₁</text>
+<line x1="622.5" y1="80" x2="622.5" y2="100" stroke="#276A9B" stroke-width="2"/>
+<path d="M 617.5 96 L 622.5 104 L 627.5 96 Z" fill="#276A9B"/>
+<text x="622.5" y="119" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#276A9B">PMT₂</text>
+<line x1="855" y1="80" x2="855" y2="100" stroke="#276A9B" stroke-width="2"/>
+<path d="M 850 96 L 855 104 L 860 96 Z" fill="#276A9B"/>
+<text x="855" y="119" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#276A9B">PMTₙ</text>
+<path d="M 105 135 v8 H 442.5 v-8" fill="none" stroke="#536873" stroke-width="1.5"/>
+<text x="273.75" y="158" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#536873">d full intervals with no payments</text>
+<line x1="855" y1="178" x2="442.5" y2="178" stroke="#276A9B" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrow)" />
+<text x="648.75" y="173" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#536873">discount payment stream to d</text>
+<line x1="442.5" y1="207" x2="105" y2="207" stroke="#276A9B" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrow)" />
+<text x="273.75" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#536873">discount PVd by d intervals</text>
+<text x="480.0" y="258" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#536873">First payment occurs at d + 1; PVd is one payment interval before it.</text>
+</svg>

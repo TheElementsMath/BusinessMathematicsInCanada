@@ -1,0 +1,147 @@
+/* =========================================================
+   FIX: Remove GitBook default borders and apply custom style
+   ========================================================= */
+
+/* Remove GitBook's extra left border and keep callout spacing consistent */
+.book .note,
+.book .example-box,
+.book .exercise-box,
+.book .theorem,
+.book .corollary,
+.book .definition-box,
+.book .lemma,
+.book .video,
+.book .objectives,
+.book .takeaways,
+.book .skills,
+.book .calculator {
+  border-left: none !important;
+  padding-left: 1em !important;
+  padding-right: 1em !important;
+}
+
+/* Custom D420 callout styles */
+.note, .example-box, .exercise-box, .theorem, .corollary, .definition-box, .lemma, .video {
+  border-left: 4px solid;
+  padding: 0.6em 1em;
+  margin: 1em 0;
+  border-radius: 8px;
+}
+
+/* Individual box colors */
+.definition-box {
+  border-color: #1E88E5;
+  background: #E3F2FD;
+}
+
+.exercise-box {
+  border-color: #424242;
+  background: #F5F5F5;
+}
+
+.example-box {
+  border-color: #FB8C00;
+  background: #FFF3E0;
+}
+
+.video {
+  border-color: #8E24AA;
+  background: #F3E5F5;
+}
+
+.theorem, .lemma, .corollary {
+  border-color: #43A047;
+  background: #E8F5E9;
+}
+
+
+.note {
+  border-color: #264653;
+  background: #E9F5F2;
+}
+
+
+
+
+
+/* Optional: Auto-label each box type */
+.video::before {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 0.3em;
+}
+
+
+.video::before {
+  content: "YouTube Videos for this Chapter:";
+}
+
+/* Style <video> elements uniformly */
+video {
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+
+
+
+/* Optional: Auto-label each box type */
+.note::before {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 0.3em;
+}
+
+/* Collapsible answers within practice exercises */
+details.answer-dropdown {
+  margin-top: 0.75em;
+  padding: 0.6em 0.8em;
+  background-color: rgba(255, 255, 255, 0.72);
+  border: 1px solid #c9d4df;
+  border-radius: 6px;
+}
+
+details.answer-dropdown summary {
+  cursor: pointer;
+  color: #2c6e9f;
+  font-weight: 700;
+}
+
+details.answer-dropdown summary p {
+  display: inline;
+  margin: 0;
+}
+
+details.answer-dropdown[open] summary {
+  margin-bottom: 0.6em;
+}
+
+details.answer-dropdown > :last-child {
+  margin-bottom: 0;
+}
+
+details.solution-dropdown {
+  margin-bottom: 0.75em;
+}
+
+
+
+
+
+
+
+/* Learning and reference callouts */
+.objectives, .takeaways, .skills, .calculator {
+  border-left: 4px solid #607D8B;
+  padding: 0.6em 1em;
+  margin: 1em 0;
+  border-radius: 8px;
+  background: #F3F6F7;
+}
+
+.objectives { border-color: #1976D2; background: #EAF3FB; }
+.takeaways { border-color: #43A047; background: #E8F5E9; }
+.skills { border-color: #00897B; background: #E0F2F1; }
+.calculator { border-color: #6D4C41; background: #EFEBE9; }

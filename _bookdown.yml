@@ -1,0 +1,26 @@
+book_filename: "business-mathematics"
+delete_merged_file: true
+new_session: true
+language:
+  ui:
+    chapter_name: "Chapter "
+rmd_files:
+  - "index.Rmd"
+  - "01-basic-mathematics.Rmd"
+  - "02-algebra.Rmd"
+  - "03-percent.Rmd"
+  - "04-ratios.Rmd"
+  - "05-merchandising.Rmd"
+  - "06-linear-equations.Rmd"
+  - "07-simple-interest.Rmd"
+  - "08-applications-simple-interest.Rmd"
+  - "09-compound-interest.Rmd"
+  - "10-compound-interest-further-topics.Rmd"
+  - "11-ordinary-annuities.Rmd"
+  - "12-ordinary-annuities-payment-number-rate.Rmd"
+  - "13-annuities-due.Rmd"
+  - "14-annuities-special-situations.Rmd"
+  - "15-loan-amortization-mortgages.Rmd"
+  - "16-bonds-sinking-funds.Rmd"
+  - "17-business-investment-decisions.Rmd"
+output_dir: "docs"

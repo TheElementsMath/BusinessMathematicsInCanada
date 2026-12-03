@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#276A9B"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="480.0" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#243746">Discount face value to find today’s purchase price</text>
+<text x="22" y="108" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#243746">T-BILL  |  government</text>
+<line x1="285" y1="104" x2="880" y2="104" stroke="#243746" stroke-width="2"/>
+<text x="285" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#243746">Purchase / issue date</text>
+<line x1="285" y1="97" x2="285" y2="112" stroke="#243746" stroke-width="2"/>
+<text x="880" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#243746">Maturity date</text>
+<line x1="880" y1="97" x2="880" y2="112" stroke="#243746" stroke-width="2"/>
+<text x="285" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#E8A23A">Price P</text>
+<line x1="880" y1="106" x2="880" y2="130" stroke="#276A9B" stroke-width="2"/>
+<path d="M 875 125 L 880 133 L 885 125 Z" fill="#276A9B"/>
+<text x="880" y="151" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#276A9B">Face value F</text>
+<line x1="880" y1="182" x2="285" y2="182" stroke="#276A9B" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrow)" />
+<text x="582.5" y="178" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="600" fill="#536873">discount at yield</text>
+<text x="22" y="242" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#243746">COMMERCIAL PAPER  |  corporation</text>
+<line x1="285" y1="238" x2="880" y2="238" stroke="#243746" stroke-width="2"/>
+<text x="285" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#243746">Purchase / issue date</text>
+<line x1="285" y1="231" x2="285" y2="246" stroke="#243746" stroke-width="2"/>
+<text x="880" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#243746">Maturity date</text>
+<line x1="880" y1="231" x2="880" y2="246" stroke="#243746" stroke-width="2"/>
+<text x="285" y="276" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#E8A23A">Price P</text>
+<line x1="880" y1="240" x2="880" y2="264" stroke="#276A9B" stroke-width="2"/>
+<path d="M 875 259 L 880 267 L 885 259 Z" fill="#276A9B"/>
+<text x="880" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#276A9B">Face value F</text>
+<line x1="880" y1="316" x2="285" y2="316" stroke="#276A9B" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrow)" />
+<text x="582.5" y="312" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="600" fill="#536873">discount at yield</text>
+<text x="480.0" y="342" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#536873">At maturity, receive F; today’s price is its present value at the required yield.</text>
+</svg>
